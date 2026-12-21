@@ -4,7 +4,9 @@ Interaktive, statische Lernseite (ohne Build-Schritt) für Entwickler:innen mit 
 
 ## Starten
 
-`index.html` im Browser öffnen oder lokal ausliefern:
+**Online:** https://chb386.github.io/java-lernpfad/
+
+Lokal: `index.html` im Browser öffnen oder ausliefern:
 
 ```bash
 python3 -m http.server 5179
