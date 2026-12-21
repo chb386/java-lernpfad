@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Java-Lernpfad: Java 8/EE → Java 25+, Jakarta EE 11 &amp; Spring Boot</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        var s = JSON.parse(localStorage.getItem('java-lernpfad.v1') || '{}');
+        var t = s.theme || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.dataset.theme = t;
+      } catch (e) { document.documentElement.dataset.theme = 'dark'; }
+    })();
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Navigation öffnen">☰</button>
+    <a href="#/" class="brand"><span class="logo-v">J</span><span class="logo-n">EE</span> Modernes Java Lernpfad</a>
+    <div class="top-progress" title="Gesamtfortschritt">
+      <div class="bar"><div class="fill" id="topFill"></div></div>
+      <span id="topLabel">0 %</span>
+    </div>
+    <button class="icon-btn" id="themeBtn" aria-label="Farbschema wechseln" title="Hell/Dunkel">🌓</button>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <input type="search" id="search" class="search" placeholder="Sessions durchsuchen… (z. B. record, EJB)" />
+      <nav id="nav"></nav>
+    </aside>
+    <main id="main" tabindex="-1"></main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js" defer></script>
+  <script src="content-se.js"></script>
+  <script src="content-ee.js"></script>
+  <script src="content-spring.js"></script>
+  <script src="content-extra.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
